@@ -17,3 +17,7 @@ Python, Pandas, Google Colab
 - Task1_StudentsPerformance.ipynb
 - StudentsPerformance.csv
 - Dataset_Analysis_Report.txt
+
+## Setup Note
+- This notebook originally used `google.colab` (`files.upload()`); when running locally in Jupyter, load `StudentsPerformance.csv` directly from the repository root.
+- Completed as part of the Elevate Labs AI & ML Internship (guided learning assignment).
